@@ -1,0 +1,43 @@
+body {
+    background: linear-gradient(skyblue, deeppink);
+    background-attachment: fixed;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+    font-size: 8em;
+    text-align: center;
+    
+    
+}
+
+#box1 {
+    background-color: lightcoral;
+    background-image: url('giphy.gif');
+    background-size: cover;
+    background-position: center;
+}
+#box2 {
+    background-color: lightseagreen;
+    background-image: url('200w.gif');
+    background-size: cover;
+    background-position: center;
+}
+#box3 {
+    background-color: lightgoldenrodyellow;
+    background-image: url('e4a871f217aca51d8c618e764217b488.gif');
+    background-size: cover;
+    background-position: center;
+}
+#box4 {
+    background-color: lightpink;
+    background-image: url('saudi-league-al-shabab.gif');
+    background-size: cover;
+    background-position: center;
+}
+.container {
+    display: flex;
+    gap: 20px;
+}
